@@ -1,0 +1,27 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["fullTextSearchPostgres"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         String  @id @default(uuid())
+  email      String? @unique
+  firstName  String  @default("")
+  lastName   String  @default("")
+  patronymic String? @default("")
+  telephone  BigInt?
+  groupId    String?
+  group      Group?  @relation(fields: [groupId], references: [id])
+}
+
+model Group {
+  id          String @id @default(uuid())
+  name        String
+  description String
+  User        User[]
+}

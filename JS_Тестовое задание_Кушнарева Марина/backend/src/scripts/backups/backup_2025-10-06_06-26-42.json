@@ -1,0 +1,4248 @@
+{
+  "timestamp": "2025-10-06T03:26:42.795Z",
+  "version": "1.0",
+  "groups": [
+    {
+      "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "name": "IT отдел",
+      "description": "Айтишники"
+    },
+    {
+      "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "name": "Бухгалтерия",
+      "description": "Не работают по четвергам"
+    },
+    {
+      "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "name": "Другое",
+      "description": ""
+    },
+    {
+      "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "name": "Маркетинговый отдел",
+      "description": "Маркетинг и реклама"
+    },
+    {
+      "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "name": "Отдел кадров",
+      "description": "Основной телефон: +7 (495) 123-45-67"
+    },
+    {
+      "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "name": "Руководство",
+      "description": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "a632c5f1-9025-4050-ae82-2fc15190790f",
+      "email": "andrey-vasilьev133@example.com",
+      "firstName": "Андрей",
+      "lastName": "Васильев",
+      "patronymic": "Дмитриевич",
+      "telephone": "7950247548",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "3ab56f1a-c8cc-41f5-8ee3-05e663610673",
+      "email": "evgeniy-vasilьev239@example.com",
+      "firstName": "Евгений",
+      "lastName": "Васильев",
+      "patronymic": "Алексеевич",
+      "telephone": "7905494367",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "b7875da0-c1d3-449e-b318-b83b95170a1e",
+      "email": "ivan-vasilьev46@example.com",
+      "firstName": "Иван",
+      "lastName": "Васильев",
+      "patronymic": "Сергеевич",
+      "telephone": "7947435953",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "2bc95988-5e3a-4f18-bfb1-0fca526d36e8",
+      "email": "dmitriy-vasilьev188@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Васильев",
+      "patronymic": "Михайлович",
+      "telephone": "7904281207",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "592ac2eb-bb5e-4c65-aeff-8926e1d788c1",
+      "email": "sergey-vasilьev230@example.com",
+      "firstName": "Сергей",
+      "lastName": "Васильев",
+      "patronymic": "Сергеевич",
+      "telephone": "7947367422",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "51760b6c-f4f3-4559-827f-469fba734352",
+      "email": "ivan-vasilьev202@example.com",
+      "firstName": "Иван",
+      "lastName": "Васильев",
+      "patronymic": "Петрович",
+      "telephone": "7921866031",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "d10f8b7b-b997-4b4c-a063-0beadc607350",
+      "email": "dmitriy-vasilьev260@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Васильев",
+      "patronymic": "Михайлович",
+      "telephone": "7972375109",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "2c073579-d016-4cd6-a058-757892d1acf1",
+      "email": "dmitriy-vasilьev262@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Васильев",
+      "patronymic": "Петрович",
+      "telephone": "7929486664",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "a46ffcbb-d36f-4ade-9717-06e491aeae2d",
+      "email": "mikhail-vasilьev245@example.com",
+      "firstName": "Михаил",
+      "lastName": "Васильев",
+      "patronymic": "Андреевич",
+      "telephone": "7920180222",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "fec20fba-e437-43fc-812b-9b4d68e19a94",
+      "email": "vladimir-vasilьev51@example.com",
+      "firstName": "Владимир",
+      "lastName": "Васильев",
+      "patronymic": "Иванович",
+      "telephone": "7934012532",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "b17ea8e2-7d49-4eb8-b3cc-a1076f444719",
+      "email": "evgeniy-vasilьev61@example.com",
+      "firstName": "Евгений",
+      "lastName": "Васильев",
+      "patronymic": "Владимирович",
+      "telephone": "7926798268",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "7e0871b9-6c5d-4f58-a0ee-37c43f453959",
+      "email": "vladimir-vasilьev0@example.com",
+      "firstName": "Владимир",
+      "lastName": "Васильев",
+      "patronymic": "Алексеевич",
+      "telephone": "7959390350",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "8770dcb3-7e76-4b23-af59-1e9146476970",
+      "email": "vladimir-vasilьev271@example.com",
+      "firstName": "Владимир",
+      "lastName": "Васильев",
+      "patronymic": "Николаевич",
+      "telephone": "7996694325",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "32d8a061-459f-44eb-b772-72a4a46c6cb8",
+      "email": "petr-vasilьev44@example.com",
+      "firstName": "Петр",
+      "lastName": "Васильев",
+      "patronymic": "Николаевич",
+      "telephone": "7987921652",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "d1f5f79f-96c5-4402-b714-867f14f05871",
+      "email": "nikolay-vasilьev31@example.com",
+      "firstName": "Николай",
+      "lastName": "Васильев",
+      "patronymic": "Дмитриевич",
+      "telephone": "7970464767",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "d3261458-c1d6-467e-a464-bcb79bb3ca03",
+      "email": "mikhail-vasilьev308@example.com",
+      "firstName": "Михаил",
+      "lastName": "Васильев",
+      "patronymic": "Андреевич",
+      "telephone": "7906714564",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "97f14c3a-23a5-4320-8886-7a3d3c1aab4d",
+      "email": "aleksey-vasilьev259@example.com",
+      "firstName": "Алексей",
+      "lastName": "Васильев",
+      "patronymic": "Михайлович",
+      "telephone": "7970437075",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "f2606e1a-0da3-4677-8ce1-88f7d21e913b",
+      "email": "natalьya-vasilьeva189@example.com",
+      "firstName": "Наталья",
+      "lastName": "Васильева",
+      "patronymic": "Михайловна",
+      "telephone": "7941699111",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "7ee90970-bb6f-408d-82d6-4608ebb3daae",
+      "email": "natalьya-vasilьeva78@example.com",
+      "firstName": "Наталья",
+      "lastName": "Васильева",
+      "patronymic": "Ивановна",
+      "telephone": "7955381395",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "61a065c2-a42d-412c-82ff-64a5cb987c78",
+      "email": "irina-vasilьeva127@example.com",
+      "firstName": "Ирина",
+      "lastName": "Васильева",
+      "patronymic": "Петровна",
+      "telephone": "7984717382",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "b4ae40dd-56bf-465f-a224-cc566f173917",
+      "email": "anna-vasilьeva57@example.com",
+      "firstName": "Анна",
+      "lastName": "Васильева",
+      "patronymic": "Алексеевна",
+      "telephone": "7905629501",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "e4c4a4fd-e980-400d-b4b8-6e0bcdcb6296",
+      "email": "natalьya-vasilьeva12@example.com",
+      "firstName": "Наталья",
+      "lastName": "Васильева",
+      "patronymic": "Алексеевна",
+      "telephone": "7979456879",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "6822d866-e4f0-4574-8e6a-0f40ff83dff1",
+      "email": "mariya-vasilьeva151@example.com",
+      "firstName": "Мария",
+      "lastName": "Васильева",
+      "patronymic": "Ивановна",
+      "telephone": "7941060471",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "77dce605-c3dc-45a8-a874-c2fdb60185ad",
+      "email": "ekaterina-vasilьeva222@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Васильева",
+      "patronymic": "Ивановна",
+      "telephone": "7973626945",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "b2c18ed8-e053-4941-99d7-56188728e0cb",
+      "email": "mariya-vasilьeva300@example.com",
+      "firstName": "Мария",
+      "lastName": "Васильева",
+      "patronymic": "Дмитриевна",
+      "telephone": "7931824912",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "79e7f790-5d29-4cf2-a92b-d2af355062f1",
+      "email": "anna-vasilьeva18@example.com",
+      "firstName": "Анна",
+      "lastName": "Васильева",
+      "patronymic": "Евгеньевна",
+      "telephone": "7990346081",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "b0faf676-1107-4744-b3ac-5da9a2252181",
+      "email": "ekaterina-vasilьeva163@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Васильева",
+      "patronymic": "Ивановна",
+      "telephone": "7978848751",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "3192f16c-86f3-4c39-9e83-a42929506931",
+      "email": "anna-vasilьeva203@example.com",
+      "firstName": "Анна",
+      "lastName": "Васильева",
+      "patronymic": "Андреевна",
+      "telephone": "7923698222",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "4ad56387-d5ac-4c09-aa1b-847d81f2e6b0",
+      "email": "svetlana-vasilьeva280@example.com",
+      "firstName": "Светлана",
+      "lastName": "Васильева",
+      "patronymic": "Сергеевна",
+      "telephone": "7944162039",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "6b450550-9310-4b1e-90db-1d5e52a7792b",
+      "email": "irina-vasilьeva141@example.com",
+      "firstName": "Ирина",
+      "lastName": "Васильева",
+      "patronymic": "Сергеевна",
+      "telephone": "7935975790",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "4815d88b-3c58-44c0-8c40-e8d02f94a501",
+      "email": "yuliya-vasilьeva181@example.com",
+      "firstName": "Юлия",
+      "lastName": "Васильева",
+      "patronymic": "Дмитриевна",
+      "telephone": "7911178043",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "c59a80ea-5125-4668-a306-17f6ace7d00b",
+      "email": "svetlana-vasilьeva211@example.com",
+      "firstName": "Светлана",
+      "lastName": "Васильева",
+      "patronymic": "Дмитриевна",
+      "telephone": "7944996416",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "51fe75d7-8607-49ea-9369-fd12f1b0af9a",
+      "email": "elena-vasilьeva119@example.com",
+      "firstName": "Елена",
+      "lastName": "Васильева",
+      "patronymic": "Михайловна",
+      "telephone": "7944962196",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3c5aff5f-e0c2-414f-a478-62d2f2de78e4",
+      "email": "irina-vasilьeva187@example.com",
+      "firstName": "Ирина",
+      "lastName": "Васильева",
+      "patronymic": "Алексеевна",
+      "telephone": "7976582431",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "fb80aa76-72f0-454d-bd40-2d5d6b3bc7b2",
+      "email": "mariya-vasilьeva169@example.com",
+      "firstName": "Мария",
+      "lastName": "Васильева",
+      "patronymic": "Сергеевна",
+      "telephone": "7913837860",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "af690e83-4086-4d73-a9d4-24dd21e8dfb5",
+      "email": "mariya-vasilьeva238@example.com",
+      "firstName": "Мария",
+      "lastName": "Васильева",
+      "patronymic": "Евгеньевна",
+      "telephone": "7950094993",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "7ef3ee49-b5b4-4feb-96f2-ef11df5f1353",
+      "email": "irina-vasilьeva154@example.com",
+      "firstName": "Ирина",
+      "lastName": "Васильева",
+      "patronymic": "Михайловна",
+      "telephone": "7908279312",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "8bb28063-cae6-4096-a7fa-b2c48db30690",
+      "email": "mariya-vasilьeva162@example.com",
+      "firstName": "Мария",
+      "lastName": "Васильева",
+      "patronymic": "Алексеевна",
+      "telephone": "7995432128",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "56efe05f-543c-47df-927f-444cbc00cba4",
+      "email": "dmitriy-ivanov204@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Иванов",
+      "patronymic": "Михайлович",
+      "telephone": "7935682217",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "e1ebab20-28e8-4002-9d17-cce683f6613a",
+      "email": "petr-ivanov247@example.com",
+      "firstName": "Петр",
+      "lastName": "Иванов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7918952087",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "e332ea1f-1c8f-475d-8b20-f3539c23ee44",
+      "email": "aleksey-ivanov115@example.com",
+      "firstName": "Алексей",
+      "lastName": "Иванов",
+      "patronymic": "Иванович",
+      "telephone": "7987461211",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3934537d-46cf-4e62-a98c-a27c6f493b04",
+      "email": "ivan-ivanov166@example.com",
+      "firstName": "Иван",
+      "lastName": "Иванов",
+      "patronymic": "Владимирович",
+      "telephone": "7951852698",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "175bb93d-6d18-4651-abb5-eebe450e3545",
+      "email": "aleksey-ivanov256@example.com",
+      "firstName": "Алексей",
+      "lastName": "Иванов",
+      "patronymic": "Петрович",
+      "telephone": "7910134955",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "0225b3ed-0d34-4142-8a19-660b35c75379",
+      "email": "petr-ivanov273@example.com",
+      "firstName": "Петр",
+      "lastName": "Иванов",
+      "patronymic": "Владимирович",
+      "telephone": "7978561652",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ddc3fcf3-0bc2-4a47-b03c-76470d53ad79",
+      "email": "vladimir-ivanov179@example.com",
+      "firstName": "Владимир",
+      "lastName": "Иванов",
+      "patronymic": "Николаевич",
+      "telephone": "7970096320",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "6de12f4c-6b8c-4b6b-8d2c-015293f90212",
+      "email": "evgeniy-ivanov65@example.com",
+      "firstName": "Евгений",
+      "lastName": "Иванов",
+      "patronymic": "Николаевич",
+      "telephone": "7924489104",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "0f5d6908-0701-4a18-921c-7d5ccee2a87e",
+      "email": "dmitriy-ivanov29@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Иванов",
+      "patronymic": "Иванович",
+      "telephone": "7910790141",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "b198ed47-7b02-4cab-922c-929b44580a5b",
+      "email": "sergey-ivanov183@example.com",
+      "firstName": "Сергей",
+      "lastName": "Иванов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7956744519",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "5dc87d22-b0ba-41e1-ba45-69c8841da100",
+      "email": "ivan-ivanov270@example.com",
+      "firstName": "Иван",
+      "lastName": "Иванов",
+      "patronymic": "Андреевич",
+      "telephone": "7997537649",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "ae5dfaff-6369-49f9-a25d-fb0a88e31516",
+      "email": "anna-ivanova20@example.com",
+      "firstName": "Анна",
+      "lastName": "Иванова",
+      "patronymic": "Сергеевна",
+      "telephone": "7949508502",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "9bfffa77-ccc9-4bb4-bc75-fd9d9b395f69",
+      "email": "yuliya-ivanova93@example.com",
+      "firstName": "Юлия",
+      "lastName": "Иванова",
+      "patronymic": "Сергеевна",
+      "telephone": "7940479339",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "88ce18b4-3c73-4922-8dd4-64ceef6ebf8f",
+      "email": "natalьya-ivanova97@example.com",
+      "firstName": "Наталья",
+      "lastName": "Иванова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7977506189",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ffe4b6b9-0cc3-4d09-95c0-f3151f355151",
+      "email": "irina-ivanova104@example.com",
+      "firstName": "Ирина",
+      "lastName": "Иванова",
+      "patronymic": "Алексеевна",
+      "telephone": "7947668267",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "5f6561b0-1788-4dfa-acb1-34890ce7a5ba",
+      "email": "natalьya-ivanova287@example.com",
+      "firstName": "Наталья",
+      "lastName": "Иванова",
+      "patronymic": "Андреевна",
+      "telephone": "7967680919",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "9ddf904a-824c-47f4-a70f-462a4e762b6a",
+      "email": "yuliya-ivanova28@example.com",
+      "firstName": "Юлия",
+      "lastName": "Иванова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7925287335",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "48e95e80-349e-45dd-875a-f4e1a8e77ed6",
+      "email": "irina-ivanova279@example.com",
+      "firstName": "Ирина",
+      "lastName": "Иванова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7966334564",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "8b9059ec-8d54-4ec4-811a-9b59e6eae612",
+      "email": "tatьyana-ivanova36@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Иванова",
+      "patronymic": "Николаевна",
+      "telephone": "7949940224",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "bccc438c-d0bc-44ef-aa8e-1debd8d25f65",
+      "email": "natalьya-ivanova117@example.com",
+      "firstName": "Наталья",
+      "lastName": "Иванова",
+      "patronymic": "Алексеевна",
+      "telephone": "7924838671",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "a15416ae-412a-454d-8275-fb7a04b409dc",
+      "email": "elena-ivanova255@example.com",
+      "firstName": "Елена",
+      "lastName": "Иванова",
+      "patronymic": "Сергеевна",
+      "telephone": "7957431609",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "d7fe86f9-2f75-4333-ad1c-991b603196b8",
+      "email": "natalьya-ivanova182@example.com",
+      "firstName": "Наталья",
+      "lastName": "Иванова",
+      "patronymic": "Михайловна",
+      "telephone": "7932317150",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "38c2be14-01fb-414a-bb80-d8e250a9e4e7",
+      "email": "tatьyana-ivanova2@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Иванова",
+      "patronymic": "Ивановна",
+      "telephone": "7904781787",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "0816ef25-e942-4702-a905-1c2f94f9426c",
+      "email": "yuliya-ivanova219@example.com",
+      "firstName": "Юлия",
+      "lastName": "Иванова",
+      "patronymic": "Михайловна",
+      "telephone": "7967137028",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "adfedd83-8400-426e-9738-1fafa8b0a17a",
+      "email": "olьga-ivanova317@example.com",
+      "firstName": "Ольга",
+      "lastName": "Иванова",
+      "patronymic": "Петровна",
+      "telephone": "7989575015",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "540c6a1f-039f-4af0-9e71-95357d33ba4c",
+      "email": "svetlana-ivanova79@example.com",
+      "firstName": "Светлана",
+      "lastName": "Иванова",
+      "patronymic": "Владимировна",
+      "telephone": "7948414689",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "7bd23540-24e9-43fc-a4c2-9e66df75194a",
+      "email": "sergey-kuznetsov167@example.com",
+      "firstName": "Сергей",
+      "lastName": "Кузнецов",
+      "patronymic": "Владимирович",
+      "telephone": "7987360600",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "1455d87a-19b3-453a-a729-54073d386047",
+      "email": "nikolay-kuznetsov284@example.com",
+      "firstName": "Николай",
+      "lastName": "Кузнецов",
+      "patronymic": "Николаевич",
+      "telephone": "7989590123",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "96e5e947-9fe1-472e-9b7b-55e721dff534",
+      "email": "ivan-kuznetsov290@example.com",
+      "firstName": "Иван",
+      "lastName": "Кузнецов",
+      "patronymic": "Михайлович",
+      "telephone": "7925125155",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "a70f2351-cc64-46bc-a355-dd10de38b379",
+      "email": "nikolay-kuznetsov190@example.com",
+      "firstName": "Николай",
+      "lastName": "Кузнецов",
+      "patronymic": "Андреевич",
+      "telephone": "7986231016",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "06a5ae88-9a43-4325-be45-ffad3d45dcc0",
+      "email": "andrey-kuznetsov291@example.com",
+      "firstName": "Андрей",
+      "lastName": "Кузнецов",
+      "patronymic": "Алексеевич",
+      "telephone": "7912517210",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "65b83402-b131-4b48-aa13-9a967d6f8cbb",
+      "email": "aleksey-kuznetsov208@example.com",
+      "firstName": "Алексей",
+      "lastName": "Кузнецов",
+      "patronymic": "Андреевич",
+      "telephone": "7933026737",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "2de8a657-92f6-4eb4-9fae-ead6c1dd9572",
+      "email": "petr-kuznetsov316@example.com",
+      "firstName": "Петр",
+      "lastName": "Кузнецов",
+      "patronymic": "Андреевич",
+      "telephone": "7900690778",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "ccb1cf1e-9efa-45d0-8cf9-9ae4b6e6b062",
+      "email": "andrey-kuznetsov15@example.com",
+      "firstName": "Андрей",
+      "lastName": "Кузнецов",
+      "patronymic": "Сергеевич",
+      "telephone": "7946878081",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "bd6828d1-5ef8-4b81-be2a-b1399a082189",
+      "email": "dmitriy-kuznetsov72@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Кузнецов",
+      "patronymic": "Иванович",
+      "telephone": "7948784251",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "bba59aba-579a-43b4-a4b5-1eb814209605",
+      "email": "sergey-kuznetsov107@example.com",
+      "firstName": "Сергей",
+      "lastName": "Кузнецов",
+      "patronymic": "Алексеевич",
+      "telephone": "7904588261",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "600e3c54-80fe-4627-aee3-03ac4928090d",
+      "email": "nikolay-kuznetsov90@example.com",
+      "firstName": "Николай",
+      "lastName": "Кузнецов",
+      "patronymic": "Петрович",
+      "telephone": "7907752753",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "4e992f0b-7277-4f53-b59a-31df3f45b69e",
+      "email": "sergey-kuznetsov102@example.com",
+      "firstName": "Сергей",
+      "lastName": "Кузнецов",
+      "patronymic": "Иванович",
+      "telephone": "7958349910",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "c33adc9d-8c09-45c9-a633-fe9f7202480a",
+      "email": "evgeniy-kuznetsov11@example.com",
+      "firstName": "Евгений",
+      "lastName": "Кузнецов",
+      "patronymic": "Сергеевич",
+      "telephone": "7913450247",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "0d468e78-ab33-4d74-ac90-04c935ef0069",
+      "email": "ivan-kuznetsov164@example.com",
+      "firstName": "Иван",
+      "lastName": "Кузнецов",
+      "patronymic": "Петрович",
+      "telephone": "7928894434",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "e24b0ce4-3aa8-4e2c-8684-486b234bbcab",
+      "email": "petr-kuznetsov311@example.com",
+      "firstName": "Петр",
+      "lastName": "Кузнецов",
+      "patronymic": "Сергеевич",
+      "telephone": "7938909177",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "4ee0ac26-f95f-40ca-94f3-559d747e535a",
+      "email": "aleksey-kuznetsov48@example.com",
+      "firstName": "Алексей",
+      "lastName": "Кузнецов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7961605496",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3af90c76-62ae-4612-9a82-c0acf8334a12",
+      "email": "petr-kuznetsov45@example.com",
+      "firstName": "Петр",
+      "lastName": "Кузнецов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7945888900",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "b097fbc3-34f5-43b1-872d-da4818bec05d",
+      "email": "evgeniy-kuznetsov265@example.com",
+      "firstName": "Евгений",
+      "lastName": "Кузнецов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7932820712",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "8781f709-3f03-4359-aaeb-1dd8e5ef8f13",
+      "email": "mikhail-kuznetsov33@example.com",
+      "firstName": "Михаил",
+      "lastName": "Кузнецов",
+      "patronymic": "Владимирович",
+      "telephone": "7913645290",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "22073324-6f0d-4490-a49e-26c1df9e986d",
+      "email": "yuliya-kuznetsova101@example.com",
+      "firstName": "Юлия",
+      "lastName": "Кузнецова",
+      "patronymic": "Михайловна",
+      "telephone": "7909637246",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "2ea8893e-8a27-49b0-8414-c6622bfad38a",
+      "email": "yuliya-kuznetsova137@example.com",
+      "firstName": "Юлия",
+      "lastName": "Кузнецова",
+      "patronymic": "Алексеевна",
+      "telephone": "7979827762",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "b6eaabdd-8861-4627-9cca-cb565920f11e",
+      "email": "anna-kuznetsova145@example.com",
+      "firstName": "Анна",
+      "lastName": "Кузнецова",
+      "patronymic": "Андреевна",
+      "telephone": "7932829628",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "34031a39-d7d8-4c5f-800f-f7a052cc4633",
+      "email": "olьga-kuznetsova304@example.com",
+      "firstName": "Ольга",
+      "lastName": "Кузнецова",
+      "patronymic": "Михайловна",
+      "telephone": "7972323323",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "936a9706-c9e4-4b47-bdfc-218dc7973b6e",
+      "email": "mariya-kuznetsova292@example.com",
+      "firstName": "Мария",
+      "lastName": "Кузнецова",
+      "patronymic": "Сергеевна",
+      "telephone": "7904811715",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "2c30fe30-2814-466b-835d-73b857b4807e",
+      "email": "yuliya-kuznetsova26@example.com",
+      "firstName": "Юлия",
+      "lastName": "Кузнецова",
+      "patronymic": "Алексеевна",
+      "telephone": "7993276758",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "d83c8db1-768d-4881-8f1e-d6ac279ee90d",
+      "email": "elena-kuznetsova263@example.com",
+      "firstName": "Елена",
+      "lastName": "Кузнецова",
+      "patronymic": "Андреевна",
+      "telephone": "7940272418",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "a3d21481-6438-4e8a-b4f6-57c5f43fd8ed",
+      "email": "svetlana-kuznetsova49@example.com",
+      "firstName": "Светлана",
+      "lastName": "Кузнецова",
+      "patronymic": "Андреевна",
+      "telephone": "7954349146",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "ebed31f7-7aab-40ba-9807-26a6e35b87dc",
+      "email": "elena-kuznetsova250@example.com",
+      "firstName": "Елена",
+      "lastName": "Кузнецова",
+      "patronymic": "Ивановна",
+      "telephone": "7925380354",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "c25486f9-4de7-4656-95b8-f600753b10d8",
+      "email": "elena-kuznetsova249@example.com",
+      "firstName": "Елена",
+      "lastName": "Кузнецова",
+      "patronymic": "Ивановна",
+      "telephone": "7983358196",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "00e75b0a-02bd-4e2f-a59d-321e52f63b4d",
+      "email": "tatьyana-kuznetsova68@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Кузнецова",
+      "patronymic": "Алексеевна",
+      "telephone": "7958768858",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "cc1ac7ee-21e7-4911-9a67-0b3b4f49eff3",
+      "email": "irina-kuznetsova76@example.com",
+      "firstName": "Ирина",
+      "lastName": "Кузнецова",
+      "patronymic": "Владимировна",
+      "telephone": "7950995424",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "3fb2e698-5943-4964-b61e-1704ff73486b",
+      "email": "ekaterina-kuznetsova94@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Кузнецова",
+      "patronymic": "Андреевна",
+      "telephone": "7931316148",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "7643ec0b-e307-4e83-97e5-083ca56251f5",
+      "email": "tatьyana-kuznetsova5@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Кузнецова",
+      "patronymic": "Михайловна",
+      "telephone": "7976147774",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "d5f60a71-ccae-4fa9-8d1a-ba1fd42df879",
+      "email": "irina-kuznetsova100@example.com",
+      "firstName": "Ирина",
+      "lastName": "Кузнецова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7902460945",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "36366689-252f-4beb-be80-040f0ca13514",
+      "email": "anna-kuznetsova177@example.com",
+      "firstName": "Анна",
+      "lastName": "Кузнецова",
+      "patronymic": "Андреевна",
+      "telephone": "7948044406",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "9aec095f-2255-452c-861c-08f2b6214273",
+      "email": "ekaterina-kuznetsova172@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Кузнецова",
+      "patronymic": "Ивановна",
+      "telephone": "7994434106",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "eb7cf7c4-021a-41b0-bddb-a431aac385d6",
+      "email": "ekaterina-kuznetsova168@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Кузнецова",
+      "patronymic": "Петровна",
+      "telephone": "7942314167",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "b0cf7711-96f2-49ea-bb7c-c5dd169c0802",
+      "email": "nikolay-morozov148@example.com",
+      "firstName": "Николай",
+      "lastName": "Морозов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7993876411",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "4420f25f-d17d-4b67-9915-ae357cff5dbc",
+      "email": "petr-morozov198@example.com",
+      "firstName": "Петр",
+      "lastName": "Морозов",
+      "patronymic": "Николаевич",
+      "telephone": "7936592310",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "b42d9e50-f2b6-4af2-83a6-ec78d1a4beb2",
+      "email": "vladimir-morozov215@example.com",
+      "firstName": "Владимир",
+      "lastName": "Морозов",
+      "patronymic": "Андреевич",
+      "telephone": "7941255552",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "a3d51e5a-ec98-4e17-988f-58588fa86e20",
+      "email": "evgeniy-morozov3@example.com",
+      "firstName": "Евгений",
+      "lastName": "Морозов",
+      "patronymic": "Михайлович",
+      "telephone": "7981658057",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "7345c64f-ea3b-4fdd-9dd5-024b8f203a63",
+      "email": "sergey-morozov70@example.com",
+      "firstName": "Сергей",
+      "lastName": "Морозов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7929375249",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "3dae62a7-e295-4f46-9f06-912151c06ced",
+      "email": "dmitriy-morozov111@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Морозов",
+      "patronymic": "Владимирович",
+      "telephone": "7931189559",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "da51a5fd-d20f-4a96-9c9a-b09c622fdc7c",
+      "email": "vladimir-morozov63@example.com",
+      "firstName": "Владимир",
+      "lastName": "Морозов",
+      "patronymic": "Алексеевич",
+      "telephone": "7949534783",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "bfe030ee-8592-4425-b141-2c54d9636c4a",
+      "email": "ivan-morozov258@example.com",
+      "firstName": "Иван",
+      "lastName": "Морозов",
+      "patronymic": "Андреевич",
+      "telephone": "7920358240",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "b102f12f-f908-4293-9c7e-acd1a2557138",
+      "email": "andrey-morozov38@example.com",
+      "firstName": "Андрей",
+      "lastName": "Морозов",
+      "patronymic": "Николаевич",
+      "telephone": "7940275501",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "3cfd9081-3f41-402f-98b9-2354f6cacb89",
+      "email": "mikhail-morozov120@example.com",
+      "firstName": "Михаил",
+      "lastName": "Морозов",
+      "patronymic": "Николаевич",
+      "telephone": "7957954167",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "3a45210f-dfc6-4856-98aa-3bfc8cb253ff",
+      "email": "sergey-morozov149@example.com",
+      "firstName": "Сергей",
+      "lastName": "Морозов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7932940611",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "27c8802c-56c9-4849-a719-0bdcbaadf77e",
+      "email": "ivan-morozov281@example.com",
+      "firstName": "Иван",
+      "lastName": "Морозов",
+      "patronymic": "Сергеевич",
+      "telephone": "7946741941",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "d8348dfc-3010-406b-9b53-15b5e60772dd",
+      "email": "mikhail-morozov126@example.com",
+      "firstName": "Михаил",
+      "lastName": "Морозов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7999902612",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "69d40f80-ca6d-4ddd-a4b8-0f7fde9c6aed",
+      "email": "dmitriy-morozov144@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Морозов",
+      "patronymic": "Михайлович",
+      "telephone": "7960826181",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "77db836c-d9f0-476d-9edd-e4067a117201",
+      "email": "mikhail-morozov158@example.com",
+      "firstName": "Михаил",
+      "lastName": "Морозов",
+      "patronymic": "Алексеевич",
+      "telephone": "7984851134",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "49087181-c6e3-4433-91a2-eec03dca14de",
+      "email": "aleksey-morozov98@example.com",
+      "firstName": "Алексей",
+      "lastName": "Морозов",
+      "patronymic": "Владимирович",
+      "telephone": "7949880846",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "5d117d4d-1f83-4a15-ad97-97b3def7b63d",
+      "email": "dmitriy-morozov195@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Морозов",
+      "patronymic": "Михайлович",
+      "telephone": "7956636302",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "c5adb2e2-a31b-4c80-a268-c95298ce3faa",
+      "email": "irina-morozova8@example.com",
+      "firstName": "Ирина",
+      "lastName": "Морозова",
+      "patronymic": "Сергеевна",
+      "telephone": "7936605607",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "7797cdc7-15ca-4aff-8d2a-43e200b08bfd",
+      "email": "natalьya-morozova34@example.com",
+      "firstName": "Наталья",
+      "lastName": "Морозова",
+      "patronymic": "Петровна",
+      "telephone": "7930106693",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "f1728bb6-cf1e-4920-82b2-fffa6c23b5a3",
+      "email": "tatьyana-morozova96@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Морозова",
+      "patronymic": "Алексеевна",
+      "telephone": "7965651506",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "24033fe1-6119-4bf7-aced-acd85d40aaf9",
+      "email": "tatьyana-morozova84@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Морозова",
+      "patronymic": "Ивановна",
+      "telephone": "7985871678",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "5a8c056f-f136-4ac5-aef0-8811dc4c5994",
+      "email": "mariya-morozova207@example.com",
+      "firstName": "Мария",
+      "lastName": "Морозова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7907031999",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "48c63f38-0fa6-424a-acd1-2acccc7959db",
+      "email": "anna-morozova161@example.com",
+      "firstName": "Анна",
+      "lastName": "Морозова",
+      "patronymic": "Николаевна",
+      "telephone": "7927747283",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "1c8823c3-1539-4edf-8838-7082bc3bdcf8",
+      "email": "irina-morozova218@example.com",
+      "firstName": "Ирина",
+      "lastName": "Морозова",
+      "patronymic": "Андреевна",
+      "telephone": "7984092307",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ebd0090b-e916-4b6f-80bc-7f715ae84e94",
+      "email": "tatьyana-morozova27@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Морозова",
+      "patronymic": "Владимировна",
+      "telephone": "7968498279",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "6f80cad7-863c-4873-add8-0ceef466ddc0",
+      "email": "mariya-morozova142@example.com",
+      "firstName": "Мария",
+      "lastName": "Морозова",
+      "patronymic": "Андреевна",
+      "telephone": "7915248393",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "ef8cf304-f7d0-49ee-8a37-acfdccbe0d8c",
+      "email": "tatьyana-morozova229@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Морозова",
+      "patronymic": "Петровна",
+      "telephone": "7902154334",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "2a613774-e6fd-4883-8be4-f325782e0cd3",
+      "email": "mariya-morozova236@example.com",
+      "firstName": "Мария",
+      "lastName": "Морозова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7995388998",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ab6d90d1-5b11-44ad-babe-e9720b72ea5e",
+      "email": "natalьya-morozova301@example.com",
+      "firstName": "Наталья",
+      "lastName": "Морозова",
+      "patronymic": "Сергеевна",
+      "telephone": "7932339698",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "3d68975f-34ae-4c84-a657-fdfcdfae3638",
+      "email": "yuliya-morozova306@example.com",
+      "firstName": "Юлия",
+      "lastName": "Морозова",
+      "patronymic": "Владимировна",
+      "telephone": "7933370417",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "d0eb0ea7-0fc0-4723-83d6-d7030076a189",
+      "email": "yuliya-morozova140@example.com",
+      "firstName": "Юлия",
+      "lastName": "Морозова",
+      "patronymic": "Михайловна",
+      "telephone": "7984757126",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ebdc1175-0ce3-4b31-93ce-4f1153185998",
+      "email": "tatьyana-morozova147@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Морозова",
+      "patronymic": "Николаевна",
+      "telephone": "7992687204",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "28ea8d4d-5eb4-4252-8d1c-b20992742983",
+      "email": "anna-morozova319@example.com",
+      "firstName": "Анна",
+      "lastName": "Морозова",
+      "patronymic": "Ивановна",
+      "telephone": "7961676642",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "5f97d5af-132f-4255-a452-64c6ee4d3982",
+      "email": "ekaterina-morozova157@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Морозова",
+      "patronymic": "Сергеевна",
+      "telephone": "7908151594",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "258ca1fc-824d-4ab6-81b5-59063b7944f7",
+      "email": "olьga-morozova261@example.com",
+      "firstName": "Ольга",
+      "lastName": "Морозова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7956435026",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "e5dcb54b-287e-46d1-bf06-c6c43f12f081",
+      "email": "evgeniy-novikov200@example.com",
+      "firstName": "Евгений",
+      "lastName": "Новиков",
+      "patronymic": "Дмитриевич",
+      "telephone": "7971742296",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "9ed6131c-7448-4e2c-a9ed-c4792cd28785",
+      "email": "andrey-novikov56@example.com",
+      "firstName": "Андрей",
+      "lastName": "Новиков",
+      "patronymic": "Андреевич",
+      "telephone": "7965561404",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "90aad959-ead7-4843-96ab-191c4f213fe4",
+      "email": "petr-novikov69@example.com",
+      "firstName": "Петр",
+      "lastName": "Новиков",
+      "patronymic": "Николаевич",
+      "telephone": "7911352993",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "e4795bc6-a0f8-4d19-937d-78131dd87d9a",
+      "email": "andrey-novikov73@example.com",
+      "firstName": "Андрей",
+      "lastName": "Новиков",
+      "patronymic": "Владимирович",
+      "telephone": "7954917739",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "d7199868-fd8f-4613-a2d4-9273a51376e2",
+      "email": "evgeniy-novikov75@example.com",
+      "firstName": "Евгений",
+      "lastName": "Новиков",
+      "patronymic": "Николаевич",
+      "telephone": "7959998650",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "fbccdc50-8145-4f4b-a94a-0b21a4621b00",
+      "email": "ivan-novikov95@example.com",
+      "firstName": "Иван",
+      "lastName": "Новиков",
+      "patronymic": "Михайлович",
+      "telephone": "7945909094",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "75c00fe4-300f-4e2c-9f9f-bd9ae0ab0a35",
+      "email": "nikolay-novikov108@example.com",
+      "firstName": "Николай",
+      "lastName": "Новиков",
+      "patronymic": "Владимирович",
+      "telephone": "7952417062",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "796aa981-ae38-4261-a234-62fc07376dbc",
+      "email": "vladimir-novikov116@example.com",
+      "firstName": "Владимир",
+      "lastName": "Новиков",
+      "patronymic": "Иванович",
+      "telephone": "7997458780",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "46eb305c-0078-48f4-a746-adf20f947e5f",
+      "email": "nikolay-novikov191@example.com",
+      "firstName": "Николай",
+      "lastName": "Новиков",
+      "patronymic": "Николаевич",
+      "telephone": "7969434708",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "2afd86c4-ccad-4de7-9d61-99f74e59e53c",
+      "email": "aleksey-novikov212@example.com",
+      "firstName": "Алексей",
+      "lastName": "Новиков",
+      "patronymic": "Сергеевич",
+      "telephone": "7970201599",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "699efa40-fe99-4592-bd62-3710f23d63ac",
+      "email": "aleksey-novikov213@example.com",
+      "firstName": "Алексей",
+      "lastName": "Новиков",
+      "patronymic": "Николаевич",
+      "telephone": "7999717158",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "259c6b75-232f-4a26-9cd7-7e346e340894",
+      "email": "vladimir-novikov231@example.com",
+      "firstName": "Владимир",
+      "lastName": "Новиков",
+      "patronymic": "Сергеевич",
+      "telephone": "7900224529",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "213cb4d2-83e9-44ef-8e0a-08eaf2511e08",
+      "email": "nikolay-novikov243@example.com",
+      "firstName": "Николай",
+      "lastName": "Новиков",
+      "patronymic": "Сергеевич",
+      "telephone": "7910384657",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "f85e3321-3ec6-40df-a948-d674b82d3d91",
+      "email": "sergey-novikov283@example.com",
+      "firstName": "Сергей",
+      "lastName": "Новиков",
+      "patronymic": "Алексеевич",
+      "telephone": "7969284590",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "2a24350d-d0de-4a47-b71e-e0e9235b8abe",
+      "email": "nikolay-novikov294@example.com",
+      "firstName": "Николай",
+      "lastName": "Новиков",
+      "patronymic": "Сергеевич",
+      "telephone": "7985425610",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "f54a2efd-dda5-4a0e-8829-8855debd7117",
+      "email": "sergey-novikov296@example.com",
+      "firstName": "Сергей",
+      "lastName": "Новиков",
+      "patronymic": "Алексеевич",
+      "telephone": "7943605036",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "eb7e534f-5458-4888-a5a1-d3b860543a4d",
+      "email": "nikolay-novikov309@example.com",
+      "firstName": "Николай",
+      "lastName": "Новиков",
+      "patronymic": "Николаевич",
+      "telephone": "7900934999",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "75ad3ce8-a3bd-4164-bca0-273df9173105",
+      "email": "mariya-novikova106@example.com",
+      "firstName": "Мария",
+      "lastName": "Новикова",
+      "patronymic": "Владимировна",
+      "telephone": "7972077140",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "3c919675-8e58-412b-aef4-93f2d8b5336a",
+      "email": "ekaterina-novikova92@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Новикова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7904742441",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "f3148a7b-5c05-4f8f-9f7e-cd0541c951f6",
+      "email": "svetlana-novikova257@example.com",
+      "firstName": "Светлана",
+      "lastName": "Новикова",
+      "patronymic": "Сергеевна",
+      "telephone": "7991904024",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "4442e26d-e805-4237-98da-0467149efda0",
+      "email": "tatьyana-novikova14@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Новикова",
+      "patronymic": "Петровна",
+      "telephone": "7949650575",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "69db226f-c4bd-4b94-a882-4a26acacf155",
+      "email": "olьga-novikova87@example.com",
+      "firstName": "Ольга",
+      "lastName": "Новикова",
+      "patronymic": "Николаевна",
+      "telephone": "7916077480",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "32d0cc17-1443-4bd6-92d9-44a339740ab7",
+      "email": "olьga-novikova114@example.com",
+      "firstName": "Ольга",
+      "lastName": "Новикова",
+      "patronymic": "Сергеевна",
+      "telephone": "7915706852",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "07863e17-14b4-43ab-8189-3e038cad6c95",
+      "email": "ekaterina-novikova185@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Новикова",
+      "patronymic": "Сергеевна",
+      "telephone": "7949230776",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "e1ed8631-8d5e-4063-a3ce-75d475f76209",
+      "email": "ekaterina-novikova194@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Новикова",
+      "patronymic": "Николаевна",
+      "telephone": "7949857072",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "8708cb1b-94b6-4d13-9a27-b3f5cdad2ddb",
+      "email": "irina-novikova221@example.com",
+      "firstName": "Ирина",
+      "lastName": "Новикова",
+      "patronymic": "Ивановна",
+      "telephone": "7997232052",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "7f7e0862-8a1a-44c8-b293-328a8021f443",
+      "email": "tatьyana-novikova274@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Новикова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7941373729",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "366595ce-e45c-4e33-8f8f-74122cd339f0",
+      "email": "irina-novikova35@example.com",
+      "firstName": "Ирина",
+      "lastName": "Новикова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7990414944",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "521fa1d0-781e-4adf-a038-5c4e14235915",
+      "email": "mariya-novikova199@example.com",
+      "firstName": "Мария",
+      "lastName": "Новикова",
+      "patronymic": "Ивановна",
+      "telephone": "7961911984",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "6f962dd5-a275-4a32-90cd-ef7cf18acef2",
+      "email": "anna-novikova165@example.com",
+      "firstName": "Анна",
+      "lastName": "Новикова",
+      "patronymic": "Михайловна",
+      "telephone": "7962018377",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "e4df0846-ac2e-46dd-9b50-facb78411fc5",
+      "email": "yuliya-novikova241@example.com",
+      "firstName": "Юлия",
+      "lastName": "Новикова",
+      "patronymic": "Сергеевна",
+      "telephone": "7973528011",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "94ec5fd6-3b19-4922-9d2b-c1c66c165d38",
+      "email": "petr-petrov99@example.com",
+      "firstName": "Петр",
+      "lastName": "Петров",
+      "patronymic": "Николаевич",
+      "telephone": "7996181790",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "c3aba7b9-8098-4ab9-aa54-7f53839d4547",
+      "email": "vladimir-petrov318@example.com",
+      "firstName": "Владимир",
+      "lastName": "Петров",
+      "patronymic": "Андреевич",
+      "telephone": "7930703398",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "3daf235d-f209-46b5-810b-71058bcd3350",
+      "email": "aleksey-petrov201@example.com",
+      "firstName": "Алексей",
+      "lastName": "Петров",
+      "patronymic": "Евгеньевич",
+      "telephone": "7912260722",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3df9d59e-20d0-4d83-9092-6302a57d134c",
+      "email": "petr-petrov237@example.com",
+      "firstName": "Петр",
+      "lastName": "Петров",
+      "patronymic": "Владимирович",
+      "telephone": "7933023181",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "1b184b8a-6a44-4586-b073-22d683fa8476",
+      "email": "vladimir-petrov232@example.com",
+      "firstName": "Владимир",
+      "lastName": "Петров",
+      "patronymic": "Николаевич",
+      "telephone": "7903792737",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "4eeaa244-59a9-4103-84bb-4dea3bc44f22",
+      "email": "vladimir-petrov67@example.com",
+      "firstName": "Владимир",
+      "lastName": "Петров",
+      "patronymic": "Андреевич",
+      "telephone": "7920629093",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "5f4e99e0-7828-44ee-9424-4920c8011049",
+      "email": "evgeniy-petrov6@example.com",
+      "firstName": "Евгений",
+      "lastName": "Петров",
+      "patronymic": "Алексеевич",
+      "telephone": "7917178245",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "478f08bd-8c28-490b-9d53-0df28bfc4b74",
+      "email": "petr-petrov285@example.com",
+      "firstName": "Петр",
+      "lastName": "Петров",
+      "patronymic": "Владимирович",
+      "telephone": "7927993787",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "70efc596-b89a-4f04-8fc6-b7dd544d406f",
+      "email": "petr-petrov139@example.com",
+      "firstName": "Петр",
+      "lastName": "Петров",
+      "patronymic": "Сергеевич",
+      "telephone": "7985611930",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "0cb67f6e-9b25-4d45-8530-a0610191d37f",
+      "email": "andrey-petrov223@example.com",
+      "firstName": "Андрей",
+      "lastName": "Петров",
+      "patronymic": "Петрович",
+      "telephone": "7985825466",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "44a26022-c9c0-43ca-a46e-6f407a5434d3",
+      "email": "dmitriy-petrov303@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Петров",
+      "patronymic": "Сергеевич",
+      "telephone": "7902412425",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "bc9c64bd-dd0c-4eca-a89d-81c74edba4f5",
+      "email": "sergey-petrov186@example.com",
+      "firstName": "Сергей",
+      "lastName": "Петров",
+      "patronymic": "Дмитриевич",
+      "telephone": "7912768763",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "1976199d-96de-4ee2-8092-cc8fa001e66d",
+      "email": "mikhail-petrov267@example.com",
+      "firstName": "Михаил",
+      "lastName": "Петров",
+      "patronymic": "Николаевич",
+      "telephone": "7906793421",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "211eb5a8-7978-48b8-8301-4436d7f4cbb4",
+      "email": "ivan-petrov193@example.com",
+      "firstName": "Иван",
+      "lastName": "Петров",
+      "patronymic": "Алексеевич",
+      "telephone": "7907680700",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "6d8bda97-9d16-4f8a-8164-880bd0b1ef9f",
+      "email": "natalьya-petrova170@example.com",
+      "firstName": "Наталья",
+      "lastName": "Петрова",
+      "patronymic": "Ивановна",
+      "telephone": "7943421708",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "69d15f37-d508-482e-8125-8f56686e4473",
+      "email": "yuliya-petrova118@example.com",
+      "firstName": "Юлия",
+      "lastName": "Петрова",
+      "patronymic": "Петровна",
+      "telephone": "7936230629",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "32b5c4c5-b0a3-44e9-8747-4a11fdce5743",
+      "email": "olьga-petrova146@example.com",
+      "firstName": "Ольга",
+      "lastName": "Петрова",
+      "patronymic": "Владимировна",
+      "telephone": "7994284273",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "fa549435-b0b8-470a-b4ef-6aea2b78ef41",
+      "email": "svetlana-petrova264@example.com",
+      "firstName": "Светлана",
+      "lastName": "Петрова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7902560670",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "6ab7e8c9-d084-4393-a7de-834a366687db",
+      "email": "olьga-petrova269@example.com",
+      "firstName": "Ольга",
+      "lastName": "Петрова",
+      "patronymic": "Алексеевна",
+      "telephone": "7999572913",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "7237fa18-7e39-4778-bc4d-286556456b54",
+      "email": "mariya-petrova216@example.com",
+      "firstName": "Мария",
+      "lastName": "Петрова",
+      "patronymic": "Владимировна",
+      "telephone": "7941489475",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "b32f2e9a-79cb-4a7c-bc1f-35e0d76ace5e",
+      "email": "svetlana-petrova315@example.com",
+      "firstName": "Светлана",
+      "lastName": "Петрова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7936761914",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "c3695bb0-e02b-46e9-a92b-217c51c4221e",
+      "email": "tatьyana-petrova295@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Петрова",
+      "patronymic": "Сергеевна",
+      "telephone": "7981608941",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "edaed9d9-60d2-486c-8634-c0e40ff7e956",
+      "email": "elena-petrova30@example.com",
+      "firstName": "Елена",
+      "lastName": "Петрова",
+      "patronymic": "Алексеевна",
+      "telephone": "7929806724",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "d239426a-0f7a-4da1-be53-a53da1b8ef56",
+      "email": "anna-petrova289@example.com",
+      "firstName": "Анна",
+      "lastName": "Петрова",
+      "patronymic": "Ивановна",
+      "telephone": "7991376619",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "5814f2df-d1a5-4c3c-8454-3dd062b91617",
+      "email": "elena-petrova74@example.com",
+      "firstName": "Елена",
+      "lastName": "Петрова",
+      "patronymic": "Андреевна",
+      "telephone": "7957721383",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "c20ff20b-17d3-43e2-877b-48f7862e90d1",
+      "email": "tatьyana-petrova220@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Петрова",
+      "patronymic": "Владимировна",
+      "telephone": "7998322562",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "903a7ebd-724b-492e-bf61-eb5369d800d6",
+      "email": "olьga-petrova77@example.com",
+      "firstName": "Ольга",
+      "lastName": "Петрова",
+      "patronymic": "Андреевна",
+      "telephone": "7958043159",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "9874f859-7d1d-4461-a926-c8c81887ec92",
+      "email": "irina-petrova180@example.com",
+      "firstName": "Ирина",
+      "lastName": "Петрова",
+      "patronymic": "Ивановна",
+      "telephone": "7981997048",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "b8e93867-0af3-4ae5-8835-d2252f8869d9",
+      "email": "aleksey-popov234@example.com",
+      "firstName": "Алексей",
+      "lastName": "Попов",
+      "patronymic": "Андреевич",
+      "telephone": "7912716976",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "65ba48a6-8edc-48de-9ac1-73799a6f7b51",
+      "email": "petr-popov13@example.com",
+      "firstName": "Петр",
+      "lastName": "Попов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7977039505",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "7a766772-ecaa-42cc-b755-f4b237d85f7c",
+      "email": "petr-popov109@example.com",
+      "firstName": "Петр",
+      "lastName": "Попов",
+      "patronymic": "Иванович",
+      "telephone": "7990822976",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "5fd304e5-467c-48c4-95a4-fddb2694908a",
+      "email": "evgeniy-popov184@example.com",
+      "firstName": "Евгений",
+      "lastName": "Попов",
+      "patronymic": "Михайлович",
+      "telephone": "7914757907",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "f5297ac0-312f-4a6f-915d-91bf02c0dd99",
+      "email": "aleksey-popov297@example.com",
+      "firstName": "Алексей",
+      "lastName": "Попов",
+      "patronymic": "Сергеевич",
+      "telephone": "7992701110",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "035a1ef7-bd88-4d50-ac8e-2eed58166158",
+      "email": "vladimir-popov156@example.com",
+      "firstName": "Владимир",
+      "lastName": "Попов",
+      "patronymic": "Владимирович",
+      "telephone": "7978570434",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "ce780b97-d1f1-48f0-835e-bf78437e8e2e",
+      "email": "nikolay-popov192@example.com",
+      "firstName": "Николай",
+      "lastName": "Попов",
+      "patronymic": "Михайлович",
+      "telephone": "7969002656",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "d7e9d663-56ab-437b-9d68-4a84abb9078c",
+      "email": "petr-popov131@example.com",
+      "firstName": "Петр",
+      "lastName": "Попов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7913979048",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "a8b50fe2-bbae-42d0-b5a0-98148db29d9b",
+      "email": "vladimir-popov66@example.com",
+      "firstName": "Владимир",
+      "lastName": "Попов",
+      "patronymic": "Михайлович",
+      "telephone": "7974638122",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "2dff4a30-9fb7-426f-83a0-a549b26e76a1",
+      "email": "nikolay-popov233@example.com",
+      "firstName": "Николай",
+      "lastName": "Попов",
+      "patronymic": "Андреевич",
+      "telephone": "7930234963",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "9152711b-d11a-4407-bd90-e8a33ef9500a",
+      "email": "mikhail-popov240@example.com",
+      "firstName": "Михаил",
+      "lastName": "Попов",
+      "patronymic": "Петрович",
+      "telephone": "7902121862",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "65f1418d-9df0-46f7-8b3c-c63aef0e537b",
+      "email": "evgeniy-popov244@example.com",
+      "firstName": "Евгений",
+      "lastName": "Попов",
+      "patronymic": "Андреевич",
+      "telephone": "7935731865",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "cf93b0e4-1477-4ce6-b28b-45519eb228e5",
+      "email": "nikolay-popov278@example.com",
+      "firstName": "Николай",
+      "lastName": "Попов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7958054835",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "ea0416ae-fc3c-4901-adfc-619b43ed59d4",
+      "email": "petr-popov248@example.com",
+      "firstName": "Петр",
+      "lastName": "Попов",
+      "patronymic": "Иванович",
+      "telephone": "7969616213",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "19757b12-17bf-4cf3-993a-bcceec5aead3",
+      "email": "andrey-popov55@example.com",
+      "firstName": "Андрей",
+      "lastName": "Попов",
+      "patronymic": "Михайлович",
+      "telephone": "7987830097",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "21369897-f550-43d8-8e9f-dbbd5d9c7d18",
+      "email": "dmitriy-popov251@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Попов",
+      "patronymic": "Иванович",
+      "telephone": "7904585909",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "6cba3749-6cab-4fb6-88df-3526918704ae",
+      "email": "ivan-popov50@example.com",
+      "firstName": "Иван",
+      "lastName": "Попов",
+      "patronymic": "Сергеевич",
+      "telephone": "7975285795",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3fdf5f9e-f0b6-4cd2-8910-9ada1eb837db",
+      "email": "vladimir-popov135@example.com",
+      "firstName": "Владимир",
+      "lastName": "Попов",
+      "patronymic": "Алексеевич",
+      "telephone": "7995748443",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "a551d15c-3f7b-4085-bc22-d23e7c2d397f",
+      "email": "vladimir-popov138@example.com",
+      "firstName": "Владимир",
+      "lastName": "Попов",
+      "patronymic": "Михайлович",
+      "telephone": "7947591356",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "77978e3f-c84d-4b1d-8761-9acff9b25898",
+      "email": "olьga-popova71@example.com",
+      "firstName": "Ольга",
+      "lastName": "Попова",
+      "patronymic": "Михайловна",
+      "telephone": "7954750616",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "67d2a8cd-5e71-4cc4-abe2-55c4a34f271f",
+      "email": "elena-popova52@example.com",
+      "firstName": "Елена",
+      "lastName": "Попова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7907059850",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "380203a0-fa7c-4c14-97ab-8fe34a17617a",
+      "email": "yuliya-popova42@example.com",
+      "firstName": "Юлия",
+      "lastName": "Попова",
+      "patronymic": "Петровна",
+      "telephone": "7906002615",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "1711c71b-aa4b-4f1b-b8a3-581643abbffc",
+      "email": "mariya-popova235@example.com",
+      "firstName": "Мария",
+      "lastName": "Попова",
+      "patronymic": "Михайловна",
+      "telephone": "7973813118",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "e7c2ab0e-0fde-4742-97af-975179f4944f",
+      "email": "ekaterina-popova196@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Попова",
+      "patronymic": "Владимировна",
+      "telephone": "7926449593",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "dbd9eecb-dea1-42ee-922d-86b32555b1dd",
+      "email": "natalьya-popova17@example.com",
+      "firstName": "Наталья",
+      "lastName": "Попова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7905328728",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "e9066ca5-9bef-4adc-a647-a77d16de3dad",
+      "email": "ekaterina-popova228@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Попова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7913883987",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "122dde1c-9045-49ed-9a30-c893f3e02780",
+      "email": "natalьya-popova307@example.com",
+      "firstName": "Наталья",
+      "lastName": "Попова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7967019631",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "bdcd275c-10c2-4ade-9f78-fcab1c41f68d",
+      "email": "anna-popova275@example.com",
+      "firstName": "Анна",
+      "lastName": "Попова",
+      "patronymic": "Алексеевна",
+      "telephone": "7951999918",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "ad9b7a87-2a16-47ee-9abd-402d6a8e23db",
+      "email": "anna-popova266@example.com",
+      "firstName": "Анна",
+      "lastName": "Попова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7971241370",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "e90a5ee0-e434-41bb-8b80-ec49b88a4d0e",
+      "email": "yuliya-popova159@example.com",
+      "firstName": "Юлия",
+      "lastName": "Попова",
+      "patronymic": "Ивановна",
+      "telephone": "7960501502",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "0547a79c-35bb-49af-8a50-cd716125ca1b",
+      "email": "olьga-popova124@example.com",
+      "firstName": "Ольга",
+      "lastName": "Попова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7929481232",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3e151b45-1f57-4ec3-b49f-29c86fe208d6",
+      "email": "natalьya-popova7@example.com",
+      "firstName": "Наталья",
+      "lastName": "Попова",
+      "patronymic": "Андреевна",
+      "telephone": "7988022562",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "f9a3f0f2-b871-4136-bd8c-ad06e87de952",
+      "email": "natalьya-popova246@example.com",
+      "firstName": "Наталья",
+      "lastName": "Попова",
+      "patronymic": "Андреевна",
+      "telephone": "7950857217",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "125df6a4-3b1c-44a6-936d-793e8ed624bc",
+      "email": "irina-popova313@example.com",
+      "firstName": "Ирина",
+      "lastName": "Попова",
+      "patronymic": "Ивановна",
+      "telephone": "7986152916",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "697aceb3-d9c4-431b-a261-1473f72cffb1",
+      "email": "natalьya-popova121@example.com",
+      "firstName": "Наталья",
+      "lastName": "Попова",
+      "patronymic": "Андреевна",
+      "telephone": "7943822386",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "7a18eaf7-3bb4-44d6-aeaa-d83c9232dafb",
+      "email": "yuliya-popova197@example.com",
+      "firstName": "Юлия",
+      "lastName": "Попова",
+      "patronymic": "Сергеевна",
+      "telephone": "7975491925",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "d4440024-aab2-4b5e-a8fc-abed91961b15",
+      "email": "natalьya-popova22@example.com",
+      "firstName": "Наталья",
+      "lastName": "Попова",
+      "patronymic": "Петровна",
+      "telephone": "7905742202",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "76a814ab-b4ca-43e5-b4c5-7bdf4fb79db0",
+      "email": "evgeniy-sidorov254@example.com",
+      "firstName": "Евгений",
+      "lastName": "Сидоров",
+      "patronymic": "Иванович",
+      "telephone": "7995293052",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "1e5696f2-b48b-4935-99bb-753f621ae45b",
+      "email": "andrey-sidorov277@example.com",
+      "firstName": "Андрей",
+      "lastName": "Сидоров",
+      "patronymic": "Михайлович",
+      "telephone": "7952019979",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "5e58243b-3bd6-4bb7-b71f-0beca8eaafbc",
+      "email": "evgeniy-sidorov53@example.com",
+      "firstName": "Евгений",
+      "lastName": "Сидоров",
+      "patronymic": "Дмитриевич",
+      "telephone": "7991158226",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "2b026dfc-594d-43df-aa72-096f7f1e1f74",
+      "email": "ivan-sidorov150@example.com",
+      "firstName": "Иван",
+      "lastName": "Сидоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7999548056",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "e55604ae-b10a-42a0-8d7a-2ca7e02c3453",
+      "email": "petr-sidorov209@example.com",
+      "firstName": "Петр",
+      "lastName": "Сидоров",
+      "patronymic": "Михайлович",
+      "telephone": "7969033135",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "d884911b-fe16-4dcf-a0fb-23f33d6025a2",
+      "email": "andrey-sidorov210@example.com",
+      "firstName": "Андрей",
+      "lastName": "Сидоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7957889005",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "bdd0314c-7449-4196-9af3-04995f6ba62a",
+      "email": "evgeniy-sidorov288@example.com",
+      "firstName": "Евгений",
+      "lastName": "Сидоров",
+      "patronymic": "Владимирович",
+      "telephone": "7980991568",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "d6c645cc-bf7f-4955-8daa-6622f50dd96d",
+      "email": "mikhail-sidorov123@example.com",
+      "firstName": "Михаил",
+      "lastName": "Сидоров",
+      "patronymic": "Николаевич",
+      "telephone": "7917135011",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "4f08818e-08bb-4cfa-9223-d8859190a089",
+      "email": "sergey-sidorov136@example.com",
+      "firstName": "Сергей",
+      "lastName": "Сидоров",
+      "patronymic": "Петрович",
+      "telephone": "7906608836",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "bcfd9d84-7fd1-402d-9a79-1cec5d626ccd",
+      "email": "andrey-sidorov40@example.com",
+      "firstName": "Андрей",
+      "lastName": "Сидоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7984494519",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3b3e01d5-02f6-4a0b-ac8f-db2f0d0f900a",
+      "email": "ivan-sidorov25@example.com",
+      "firstName": "Иван",
+      "lastName": "Сидоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7967504915",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "6882e06d-f8a5-431c-835a-d71ae71aab2c",
+      "email": "nikolay-sidorov37@example.com",
+      "firstName": "Николай",
+      "lastName": "Сидоров",
+      "patronymic": "Николаевич",
+      "telephone": "7947796238",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "bcb79f24-0769-48c3-a08d-2445366fb61c",
+      "email": "andrey-sidorov9@example.com",
+      "firstName": "Андрей",
+      "lastName": "Сидоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7983000547",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "29ca32a6-b373-4aa0-9499-98e5fd00e071",
+      "email": "nikolay-sidorov32@example.com",
+      "firstName": "Николай",
+      "lastName": "Сидоров",
+      "patronymic": "Евгеньевич",
+      "telephone": "7945648240",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "96fe9307-0fac-4d11-9b56-b99e0fd5b4c5",
+      "email": "elena-sidorova242@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7987278750",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "2f2bb759-90a6-40fe-b461-99cae1ad9a9b",
+      "email": "elena-sidorova80@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Владимировна",
+      "telephone": "7989468453",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "4f7dee14-4073-4922-86f4-cf0ebf0fd089",
+      "email": "irina-sidorova305@example.com",
+      "firstName": "Ирина",
+      "lastName": "Сидорова",
+      "patronymic": "Андреевна",
+      "telephone": "7929770836",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ba613f76-2983-412e-abf2-3bfba48c88cc",
+      "email": "yuliya-sidorova175@example.com",
+      "firstName": "Юлия",
+      "lastName": "Сидорова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7980487538",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "b71c2455-b980-4bbb-99a2-a0c8f64c5360",
+      "email": "anna-sidorova286@example.com",
+      "firstName": "Анна",
+      "lastName": "Сидорова",
+      "patronymic": "Михайловна",
+      "telephone": "7930710783",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "862d8138-1584-4b92-8ca6-eace04b67eb6",
+      "email": "natalьya-sidorova171@example.com",
+      "firstName": "Наталья",
+      "lastName": "Сидорова",
+      "patronymic": "Николаевна",
+      "telephone": "7953960507",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "f9d5c3c4-aef6-4128-a47e-c4a1ec48bd56",
+      "email": "mariya-sidorova226@example.com",
+      "firstName": "Мария",
+      "lastName": "Сидорова",
+      "patronymic": "Петровна",
+      "telephone": "7909478917",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "08a91fa8-96e3-40cd-b275-6148fe2149ae",
+      "email": "ekaterina-sidorova314@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Сидорова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7996423707",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "10a0e11d-6261-425b-8eec-28e3ddd5de8d",
+      "email": "natalьya-sidorova272@example.com",
+      "firstName": "Наталья",
+      "lastName": "Сидорова",
+      "patronymic": "Владимировна",
+      "telephone": "7929003442",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "f46abe3f-82a1-48e4-940a-1681be3519e7",
+      "email": "elena-sidorova62@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Николаевна",
+      "telephone": "7954370177",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3f781f8b-efb0-4b44-9c89-f4efd47657b0",
+      "email": "elena-sidorova129@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Сергеевна",
+      "telephone": "7959180226",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "842432d9-b28f-419b-843c-339930d446e3",
+      "email": "elena-sidorova4@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Андреевна",
+      "telephone": "7978138123",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "9119d701-ca0c-41c4-967e-b236fb41bb62",
+      "email": "elena-sidorova205@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Сергеевна",
+      "telephone": "7964143824",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "bcee5223-d5c7-41ca-b562-16673e5ea70b",
+      "email": "elena-sidorova19@example.com",
+      "firstName": "Елена",
+      "lastName": "Сидорова",
+      "patronymic": "Алексеевна",
+      "telephone": "7987023215",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "d486f802-4c09-4af8-bc60-a1145f4b5808",
+      "email": "irina-sidorova81@example.com",
+      "firstName": "Ирина",
+      "lastName": "Сидорова",
+      "patronymic": "Сергеевна",
+      "telephone": "7959021049",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "aba494c4-f7ab-4d8b-a1be-d8a7f6e71bd8",
+      "email": "andrey-smirnov152@example.com",
+      "firstName": "Андрей",
+      "lastName": "Смирнов",
+      "patronymic": "Николаевич",
+      "telephone": "7917560379",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "9e507aae-42b7-467f-aee5-f05e955aabdc",
+      "email": "ivan-smirnov130@example.com",
+      "firstName": "Иван",
+      "lastName": "Смирнов",
+      "patronymic": "Владимирович",
+      "telephone": "7901275824",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "de77cd8b-4945-47c1-ac03-9761c2756450",
+      "email": "mikhail-smirnov128@example.com",
+      "firstName": "Михаил",
+      "lastName": "Смирнов",
+      "patronymic": "Евгеньевич",
+      "telephone": "7915203975",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "dd41ec83-aba9-458b-806b-34bd7c02c27e",
+      "email": "nikolay-smirnov103@example.com",
+      "firstName": "Николай",
+      "lastName": "Смирнов",
+      "patronymic": "Петрович",
+      "telephone": "7963725409",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "d9f987e3-ef97-441e-85c1-ff6ee249a0fc",
+      "email": "mikhail-smirnov91@example.com",
+      "firstName": "Михаил",
+      "lastName": "Смирнов",
+      "patronymic": "Иванович",
+      "telephone": "7927463239",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "871780f1-8d7a-4ae0-a3ad-a2541650f6c8",
+      "email": "nikolay-smirnov82@example.com",
+      "firstName": "Николай",
+      "lastName": "Смирнов",
+      "patronymic": "Андреевич",
+      "telephone": "7946968598",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "ea0a667b-f419-405d-91f5-4658d3afda6b",
+      "email": "nikolay-smirnov214@example.com",
+      "firstName": "Николай",
+      "lastName": "Смирнов",
+      "patronymic": "Иванович",
+      "telephone": "7936348228",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "0974a5b3-f029-477a-bf01-fa861b4d772c",
+      "email": "andrey-smirnov54@example.com",
+      "firstName": "Андрей",
+      "lastName": "Смирнов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7929907663",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "d51e53be-c226-459a-91ce-6ecff5a70aa2",
+      "email": "sergey-smirnov253@example.com",
+      "firstName": "Сергей",
+      "lastName": "Смирнов",
+      "patronymic": "Владимирович",
+      "telephone": "7915660054",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "316e9a8c-6357-41f9-a57c-a2fb20a2b389",
+      "email": "evgeniy-smirnov47@example.com",
+      "firstName": "Евгений",
+      "lastName": "Смирнов",
+      "patronymic": "Петрович",
+      "telephone": "7950667988",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "1bb5b692-3f48-4ff4-8659-4c3e0429106e",
+      "email": "nikolay-smirnov43@example.com",
+      "firstName": "Николай",
+      "lastName": "Смирнов",
+      "patronymic": "Иванович",
+      "telephone": "7960328694",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "55344a9c-df02-42a4-853a-4d5ae16d2a1b",
+      "email": "sergey-smirnov39@example.com",
+      "firstName": "Сергей",
+      "lastName": "Смирнов",
+      "patronymic": "Николаевич",
+      "telephone": "7999675237",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "b522fdd1-5d17-4162-ab10-84ac8c1e067f",
+      "email": "aleksey-smirnov23@example.com",
+      "firstName": "Алексей",
+      "lastName": "Смирнов",
+      "patronymic": "Дмитриевич",
+      "telephone": "7932273601",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "2047e8cc-a9fc-4377-9093-2f1b21e209c7",
+      "email": "vladimir-smirnov299@example.com",
+      "firstName": "Владимир",
+      "lastName": "Смирнов",
+      "patronymic": "Сергеевич",
+      "telephone": "7939494107",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "46cc66eb-9610-4288-80a9-877bd65cabfd",
+      "email": "aleksey-smirnov143@example.com",
+      "firstName": "Алексей",
+      "lastName": "Смирнов",
+      "patronymic": "Владимирович",
+      "telephone": "7952817448",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "b26340c5-eab5-43f0-b66c-02187c9f91f8",
+      "email": "dmitriy-smirnov134@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Смирнов",
+      "patronymic": "Владимирович",
+      "telephone": "7959329792",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "dbc26765-017d-4699-96b3-21000a6ece21",
+      "email": "natalьya-smirnova217@example.com",
+      "firstName": "Наталья",
+      "lastName": "Смирнова",
+      "patronymic": "Андреевна",
+      "telephone": "7994709971",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "a7fd47d5-c391-40d9-bb71-1b418a7e4d13",
+      "email": "ekaterina-smirnova60@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Смирнова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7939832349",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "d46261c9-bc7b-42c5-870b-19f81cfc48aa",
+      "email": "irina-smirnova282@example.com",
+      "firstName": "Ирина",
+      "lastName": "Смирнова",
+      "patronymic": "Николаевна",
+      "telephone": "7906045918",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "3f0571ad-4028-4d82-87ec-be55a657114f",
+      "email": "anna-smirnova225@example.com",
+      "firstName": "Анна",
+      "lastName": "Смирнова",
+      "patronymic": "Петровна",
+      "telephone": "7916583012",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "81443649-a7f2-4bee-b265-ead13e1ef83c",
+      "email": "ekaterina-smirnova293@example.com",
+      "firstName": "Екатерина",
+      "lastName": "Смирнова",
+      "patronymic": "Андреевна",
+      "telephone": "7993621604",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "972da829-85f2-4d66-b2ae-cd25af958052",
+      "email": "svetlana-smirnova89@example.com",
+      "firstName": "Светлана",
+      "lastName": "Смирнова",
+      "patronymic": "Николаевна",
+      "telephone": "7924317327",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "a78a018f-ef26-4d5e-bfdc-fc18956d11ce",
+      "email": "olьga-smirnova298@example.com",
+      "firstName": "Ольга",
+      "lastName": "Смирнова",
+      "patronymic": "Михайловна",
+      "telephone": "7929974298",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "aa37f740-b6b8-40c4-9144-3f20303191c8",
+      "email": "natalьya-smirnova16@example.com",
+      "firstName": "Наталья",
+      "lastName": "Смирнова",
+      "patronymic": "Андреевна",
+      "telephone": "7918478720",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "69ec0197-2102-47cb-a44d-a6fba956a2f8",
+      "email": "tatьyana-smirnova153@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Смирнова",
+      "patronymic": "Николаевна",
+      "telephone": "7902036518",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "738d3b3f-a804-4e04-8dc9-d1483a6d8449",
+      "email": "ivan-fedorov224@example.com",
+      "firstName": "Иван",
+      "lastName": "Федоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7947066258",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "518936d4-fbe1-4225-a5af-eb5ade0c5424",
+      "email": "andrey-fedorov58@example.com",
+      "firstName": "Андрей",
+      "lastName": "Федоров",
+      "patronymic": "Евгеньевич",
+      "telephone": "7937083094",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "39461e70-c02e-422d-a474-69102eae1a6c",
+      "email": "sergey-fedorov105@example.com",
+      "firstName": "Сергей",
+      "lastName": "Федоров",
+      "patronymic": "Николаевич",
+      "telephone": "7954540481",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "b3e7a435-1f72-4071-97b2-193e92d943a4",
+      "email": "dmitriy-fedorov41@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Федоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7989496703",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "677259b1-ce27-4e4e-88f4-2e146c6828f8",
+      "email": "andrey-fedorov252@example.com",
+      "firstName": "Андрей",
+      "lastName": "Федоров",
+      "patronymic": "Владимирович",
+      "telephone": "7911107988",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "b8f4af77-75de-41af-9340-2518d860a539",
+      "email": "evgeniy-fedorov110@example.com",
+      "firstName": "Евгений",
+      "lastName": "Федоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7906312918",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "f96dd49b-bdff-49ee-ae82-5a9196a041cf",
+      "email": "vladimir-fedorov302@example.com",
+      "firstName": "Владимир",
+      "lastName": "Федоров",
+      "patronymic": "Дмитриевич",
+      "telephone": "7920446913",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "bc5d04f3-e315-41bd-974a-ecf3f0bf18fd",
+      "email": "nikolay-fedorov178@example.com",
+      "firstName": "Николай",
+      "lastName": "Федоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7921801618",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "0b58dc5a-abb2-4688-9a65-8f7ce757993a",
+      "email": "vladimir-fedorov310@example.com",
+      "firstName": "Владимир",
+      "lastName": "Федоров",
+      "patronymic": "Михайлович",
+      "telephone": "7972630385",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "3ae6820a-24ac-491a-aa13-d747bbf7e2f0",
+      "email": "andrey-fedorov64@example.com",
+      "firstName": "Андрей",
+      "lastName": "Федоров",
+      "patronymic": "Иванович",
+      "telephone": "7973199535",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "98845766-ec1b-416f-be0a-9affccf30ec6",
+      "email": "sergey-fedorov24@example.com",
+      "firstName": "Сергей",
+      "lastName": "Федоров",
+      "patronymic": "Николаевич",
+      "telephone": "7987978759",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "06810d94-a1c1-4fd5-917e-d0139c3b214d",
+      "email": "sergey-fedorov122@example.com",
+      "firstName": "Сергей",
+      "lastName": "Федоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7915198182",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "4d94b038-3d9b-4d72-baf1-269579241bc9",
+      "email": "dmitriy-fedorov227@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Федоров",
+      "patronymic": "Иванович",
+      "telephone": "7924174980",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "68a59922-fb89-49d2-b630-ca0a7cc91e10",
+      "email": "petr-fedorov155@example.com",
+      "firstName": "Петр",
+      "lastName": "Федоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7915289381",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "c5e6c617-00be-4b33-aabb-53e5c9a762ab",
+      "email": "ivan-fedorov125@example.com",
+      "firstName": "Иван",
+      "lastName": "Федоров",
+      "patronymic": "Алексеевич",
+      "telephone": "7902495538",
+      "groupId": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+      "group": {
+        "id": "53f9b7e3-37c4-4a2f-83b4-9849eb36db00",
+        "name": "Маркетинговый отдел"
+      },
+      "groupName": "Маркетинговый отдел"
+    },
+    {
+      "id": "7b7c7ae2-6b2f-4451-b4ad-2064f07249e9",
+      "email": "petr-fedorov83@example.com",
+      "firstName": "Петр",
+      "lastName": "Федоров",
+      "patronymic": "Владимирович",
+      "telephone": "7991078349",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "c4d74dfd-f5ca-4260-a9fb-cefea9fc7f9f",
+      "email": "petr-fedorov21@example.com",
+      "firstName": "Петр",
+      "lastName": "Федоров",
+      "patronymic": "Михайлович",
+      "telephone": "7993947282",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "372b1db2-5936-4bb0-a938-24f60fe768ca",
+      "email": "petr-fedorov206@example.com",
+      "firstName": "Петр",
+      "lastName": "Федоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7997502804",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "858f9c00-0ffc-4698-bc45-069de4b4b7e5",
+      "email": "dmitriy-fedorov85@example.com",
+      "firstName": "Дмитрий",
+      "lastName": "Федоров",
+      "patronymic": "Андреевич",
+      "telephone": "7995431034",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "018d5e8f-29e5-4b75-ba35-a053107fef9e",
+      "email": "aleksey-fedorov86@example.com",
+      "firstName": "Алексей",
+      "lastName": "Федоров",
+      "patronymic": "Петрович",
+      "telephone": "7966564517",
+      "groupId": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+      "group": {
+        "id": "83b523a3-b5a0-47a0-bd1f-4c1544147664",
+        "name": "Отдел кадров"
+      },
+      "groupName": "Отдел кадров"
+    },
+    {
+      "id": "b9ca30c3-f4b9-435a-bb29-80d270552ad1",
+      "email": "nikolay-fedorov268@example.com",
+      "firstName": "Николай",
+      "lastName": "Федоров",
+      "patronymic": "Сергеевич",
+      "telephone": "7955397375",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    },
+    {
+      "id": "02c171c1-7298-4b49-afd1-752b8b74dd4d",
+      "email": "irina-fedorova312@example.com",
+      "firstName": "Ирина",
+      "lastName": "Федорова",
+      "patronymic": "Алексеевна",
+      "telephone": "7904149473",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3da6cb1a-903e-4661-9817-994e05ec56e1",
+      "email": "yuliya-fedorova173@example.com",
+      "firstName": "Юлия",
+      "lastName": "Федорова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7954379735",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "416f1aec-8a16-44d8-a948-11eecb3b57aa",
+      "email": "tatьyana-fedorova276@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Федорова",
+      "patronymic": "Николаевна",
+      "telephone": "7951619848",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "00d1bb8c-1cab-40e5-bcba-a8d4224e425b",
+      "email": "olьga-fedorova112@example.com",
+      "firstName": "Ольга",
+      "lastName": "Федорова",
+      "patronymic": "Михайловна",
+      "telephone": "7937279973",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "117f7ceb-b433-4e44-b86e-cb2f2f710751",
+      "email": "tatьyana-fedorova59@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Федорова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7940144967",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "f506ea57-30ac-459b-8972-6d6a26aa3ce4",
+      "email": "anna-fedorova160@example.com",
+      "firstName": "Анна",
+      "lastName": "Федорова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7993908480",
+      "groupId": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+      "group": {
+        "id": "b82b0ba7-5117-4ea9-9c5d-2388082d88c0",
+        "name": "Другое"
+      },
+      "groupName": "Другое"
+    },
+    {
+      "id": "84e4a84e-c91d-4cf4-b6a6-2ee8c0e63061",
+      "email": "elena-fedorova113@example.com",
+      "firstName": "Елена",
+      "lastName": "Федорова",
+      "patronymic": "Ивановна",
+      "telephone": "7967787995",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "7ef5f14e-a213-4edd-b840-6313742d4b2a",
+      "email": "tatьyana-fedorova88@example.com",
+      "firstName": "Татьяна",
+      "lastName": "Федорова",
+      "patronymic": "Сергеевна",
+      "telephone": "7978573715",
+      "groupId": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+      "group": {
+        "id": "f4a1d9ef-e8b5-4f57-8096-082076fa294c",
+        "name": "Бухгалтерия"
+      },
+      "groupName": "Бухгалтерия"
+    },
+    {
+      "id": "9467637a-08e2-40e3-b234-91fc4759e9fc",
+      "email": "elena-fedorova10@example.com",
+      "firstName": "Елена",
+      "lastName": "Федорова",
+      "patronymic": "Дмитриевна",
+      "telephone": "7947619907",
+      "groupId": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+      "group": {
+        "id": "011c5fb7-bf5e-4a73-8e47-3c80af02faf2",
+        "name": "IT отдел"
+      },
+      "groupName": "IT отдел"
+    },
+    {
+      "id": "e827eca1-da92-46a3-ae5b-74fb0707be96",
+      "email": "natalьya-fedorova176@example.com",
+      "firstName": "Наталья",
+      "lastName": "Федорова",
+      "patronymic": "Михайловна",
+      "telephone": "7991352959",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "3b18e457-cb96-428a-bfb6-eaf7b6af7720",
+      "email": "svetlana-fedorova174@example.com",
+      "firstName": "Светлана",
+      "lastName": "Федорова",
+      "patronymic": "Алексеевна",
+      "telephone": "7946410969",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "1df1bde5-a654-4f63-946d-029a25a6e2ac",
+      "email": "mariya-fedorova132@example.com",
+      "firstName": "Мария",
+      "lastName": "Федорова",
+      "patronymic": "Евгеньевна",
+      "telephone": "7904918922",
+      "groupId": null,
+      "group": null,
+      "groupName": null
+    },
+    {
+      "id": "67fe68be-48aa-4308-8b46-e058e5042cf9",
+      "email": "mariya-fedorova1@example.com",
+      "firstName": "Мария",
+      "lastName": "Федорова",
+      "patronymic": "Сергеевна",
+      "telephone": "7967472754",
+      "groupId": "4abba027-969c-435c-8e73-84cd65d7a137",
+      "group": {
+        "id": "4abba027-969c-435c-8e73-84cd65d7a137",
+        "name": "Руководство"
+      },
+      "groupName": "Руководство"
+    }
+  ]
+}
